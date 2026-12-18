@@ -1,0 +1,1 @@
+- Use two different ai's to generate and to test
